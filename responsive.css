@@ -1,0 +1,179 @@
+@media (max-width: 1300px) {
+    
+}
+@media only screen and (max-width: 992px){
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    .navbar {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav-menu {
+        margin-top: 5%;
+        line-height: 3rem;
+        display: block;
+        height: 0;
+        width: 100%;
+        overflow: hidden;
+        transition: 0.7s height ease-in-out;
+        text-align: center;
+        border-radius: 10px;
+    }
+    .nav-menu .btn button{
+        width: 100%;
+        margin: 0;
+        margin-top: 5%;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    .nav-toggle i {
+        display: block;
+        font-size: 1.7rem;
+    }
+
+    .open{
+        height: 300px;
+      }
+
+
+
+    .fashion {
+        width: 100%;
+    }
+
+    .hero{
+        width: 100%;
+        padding-bottom: 8%;
+    }
+
+    .navbar {
+        width: 100%;
+        display: block;
+    }
+    .nav-menu ul{
+        display: block;
+    }
+    
+    .header{
+        width: 100%;
+        display: block;
+        margin-top: 10%;
+    }
+    .header-img {
+        width: 100%;
+        margin-top: 5%;
+    }
+
+    .brand-logo{
+        width: 100%;
+        display: block;
+    }
+
+    .new-arrivals {
+        padding-top: 10%;
+        padding-bottom: 5%;
+    }
+
+    .new-arrivals .card {
+        margin-bottom: 5%;
+    }
+    .new-arrivals .box-container {
+        display: block;
+    }
+    .new-arrivals .card-text {
+        padding: 20px;
+        line-height: 1rem;
+    }
+    .new-arrivals h1 {
+        font-size: 1.7rem;
+    }
+
+    .banner {
+        display: block;
+        align-items: center;
+    }
+    .banner-img  {
+        width: 100%;
+    }
+    .banner-text{
+        width: 350px;
+        text-align: center;
+        padding: 0;
+        padding-bottom: 30px;
+        margin: 0 auto;
+    }
+    .banner-text p {
+        margin-bottom: 15px;
+    }
+
+    .favorite {
+        margin-top: 5%;
+    }
+    .favorite .container {
+        width: 100%;
+        display: block;
+        
+    }
+    .favorite .card {
+        width: 350px;
+        margin-top: 5%;
+    }
+    .favorite .card-text {
+        /* padding: 10px; */
+        line-height: 1rem;
+    }
+    
+    .download-box h1 {
+        font-size: 1.5rem;
+    }
+    .download-box p {
+        font-size: 0.8rem;
+        color: #909090;
+    }
+    
+    .community-box {
+        width: 100%;
+        padding-top: 10%;
+        padding-bottom: 10%;
+    }
+    .community-box .text h1 {
+        font-size: 1.8rem;
+        line-height: 2rem;
+    }
+    .community-box .text p {
+        margin: 20px 0 20px 0;
+        font-size: 0.7rem;
+    }
+    .community-box .btn {
+        right: 13%;
+    }
+
+    .footer {
+        width: 100%;
+        display: block;
+        text-align: center;
+        padding: 0;
+        padding-top: 10%;
+        padding-bottom: 10%;
+        
+    }
+    .footer .fashion p {
+        margin: 0 auto
+    }
+
+    .fashion .social-icon {
+        margin-top: 20px;
+    }
+
+    .footer .card {
+        margin-top: 10%;
+    }
+}
